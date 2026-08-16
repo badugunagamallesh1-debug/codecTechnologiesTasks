@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce Product Catalog",
+  "description": "Scalable e-commerce product catalog with modular Express backend, category modeling, indexed search, filtering, backend pagination, and REST API architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
